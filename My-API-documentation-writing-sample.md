@@ -28,4 +28,4 @@ Stripe API supports the following types of authentication
 ## you can use the balance request to get the available balance on the credit card
 ## get operation is only possible for this request
 ## endpoint for this operation:
-### {{baseUrl}}/v1/balance 
+`{{baseUrl}}/v1/balance `
