@@ -18,7 +18,7 @@ This is the technical writing portfolio of Mel Chinn.
 
 ### How to Connect to the Stripe API?
 <img width="347" alt="image" src="https://github.com/melchinn071023/api__documentation_sample/assets/143894822/f5ee2164-80db-48ec-a0d4-37e6752374f5">
-> you need to also register for account on stripe.com to be able to gain full access. 
+you need to also register for account on stripe.com to be able to gain full access. 
 
 How to Authenticate to the Stripe API? 
 .....go there.....do that.....obtain the API key
