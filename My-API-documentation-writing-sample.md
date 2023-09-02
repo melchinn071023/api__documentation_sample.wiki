@@ -2,10 +2,10 @@ This is the technical writing portfolio of Mel Chinn.
 # Sample Stripe API documentation.
 
 ### Introduction: 
-## What is Stripe? 
+## What is all about Stripe? 
 > Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster.
 
-### What is the API all about, its intended usage[describe the API itself [REST?] 
+###  Does it use RESTFUL Representation?
 
 > The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
