@@ -3,10 +3,14 @@ This is the technical writing portfolio of Mel Chinn.
 
 ### Introduction: 
 What is Stripe? 
-## _  Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster._ 
+_  Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster._ 
 
 ### What is the API all about, its intended usage[describe the API itself [Rest or no?] 
+
+_The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs._
+
 ### What can the target audience of developers expect? 
+
 ### What can you use this API for....financial management of online payments.
 
 ## How to Connect to the Stripe API?
@@ -22,6 +26,7 @@ Stripe API supports the following types of authentication
 "Authorization: Bearer sk_test_51Nlw8nHQ7qoEwu9uO7aU68HgnoyAnrV5n2slXzPa67K6vsQiKnuI6WUvnNFdjt3MuorHcBXYBXYlX7CN8sdVhLpE00y5zpno1S"
 
 # # Requests and Responses of Stripe API
+
 # #  What are the requests that you can use?
 ....
 # #  What responses can I expect?
