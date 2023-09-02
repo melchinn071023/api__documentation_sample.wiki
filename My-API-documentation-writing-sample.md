@@ -1,7 +1,11 @@
 This is the technical writing portfolio of Mel Chinn.
 # Sample Stripe API documentation.
 
-# # Introduction: What is Stripe? What is the API all about, its intended usage[describe the API itself [Rest or no?] What can the target audience of developers expect? What can you use this API for....financial management of online payments.
+# # Introduction: 
+### What is Stripe? 
+### What is the API all about, its intended usage[describe the API itself [Rest or no?] 
+### What can the target audience of developers expect? 
+### What can you use this API for....financial management of online payments.
 
 # # How to Connect to the Stripe API?
 ......to connect to the Stripe API , you need to use the https://stripe.com/docs/api [https://api.stripe.com base URL]
