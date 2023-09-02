@@ -10,6 +10,8 @@ This is the technical writing portfolio of Mel Chinn.
 > The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
 ### What can the target audience of developers expect? 
+<img width="113" alt="image" src="https://github.com/melchinn071023/api__documentation_sample/assets/143894822/5eae37d7-9e83-4210-a3a0-fd0a27746448">
+
 
 ### What can you use this API for....financial management of online payments.
 
