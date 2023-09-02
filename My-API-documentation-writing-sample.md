@@ -1,7 +1,7 @@
 This is the technical writing portfolio of Mel Chinn.
 # Sample Stripe API documentation.
 
-# # # Introduction: 
+# Introduction: 
 What is Stripe? 
 
 ### What is the API all about, its intended usage[describe the API itself [Rest or no?] 
