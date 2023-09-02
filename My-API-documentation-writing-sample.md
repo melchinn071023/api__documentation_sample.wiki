@@ -3,7 +3,7 @@ This is the technical writing portfolio of Mel Chinn.
 
 ### Introduction: 
 ## What is Stripe? 
-Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster. 
+_Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster. _
 
 ### What is the API all about, its intended usage[describe the API itself [Rest or no?] 
 
