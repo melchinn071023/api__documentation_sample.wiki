@@ -7,9 +7,10 @@ This is the technical writing portfolio of Mel Chinn.
 ### What can the target audience of developers expect? 
 ### What can you use this API for....financial management of online payments.
 
-# # How to Connect to the Stripe API?
-......to connect to the Stripe API , you need to use the https://stripe.com/docs/api [https://api.stripe.com base URL]
-you need to also register for account on stripe.com to be able to gain full access. 
+## How to Connect to the Stripe API?
+### How to connect to the Stripe API
+......you need to use the https://stripe.com/docs/api [https://api.stripe.com base URL]
+.......you need to also register for account on stripe.com to be able to gain full access. 
 
 # # How to Authenticate to the Stripe API? 
 .....go there.....do that.....obtain the API key
