@@ -19,9 +19,27 @@ This is the technical writing portfolio of Mel Chinn.
 ### How to Connect to the Stripe API?
 <img width="347" alt="image" src="https://github.com/melchinn071023/api__documentation_sample/assets/143894822/f5ee2164-80db-48ec-a0d4-37e6752374f5">
 
-* you need to also register for account on stripe.com to be able to gain full access. 
+* You will need to also register for account on stripe.com to be able to gain full access. 
 
-How to Authenticate to the Stripe API? 
+### How to obtain your Stripe API key? 
+* Create account with Stripe.com
+* Search for API Keys
+* Open for Developers > API Keys
+* Find your "Secret Keys
+* Now you can authenticate your application in a secure manner.
+
+
+.....go there.....do that.....obtain the API key
+Stripe API supports the following types of authentication
+....bearer token
+...explain and give example of what it will look like:  
+"Authorization: Bearer sk_test_51Nlw8nHQ7qoEwu9uO7aU68HgnoyAnrV5n2slXzPa67K6vsQiKnuI6WUvnNFdjt3MuorHcBXYBXYlX7CN8sdVhLpE00y5zpno1S"
+
+# # Requests and Responses of Stripe API
+
+Now you can authenticate your application in a secure manner.
+
+
 .....go there.....do that.....obtain the API key
 Stripe API supports the following types of authentication
 ....bearer token
