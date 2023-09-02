@@ -1,8 +1,9 @@
 This is the technical writing portfolio of Mel Chinn.
 # Sample Stripe API documentation.
 
-# Introduction: 
+Introduction: 
 What is Stripe? 
+###  Stripe is a suite of APIs powering online payment processing and commerce solutions for internet businesses of all sizes. Accept payments and scale faster. 
 
 ### What is the API all about, its intended usage[describe the API itself [Rest or no?] 
 ### What can the target audience of developers expect? 
