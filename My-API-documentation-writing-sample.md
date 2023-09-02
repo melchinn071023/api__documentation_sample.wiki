@@ -1,0 +1,27 @@
+This is the technical writing portfolio of Mel Chinn.
+# Sample Stripe API documentation.
+
+# # Introduction: What is Stripe? What is the API all about, its intended usage[describe the API itself [Rest or no?] What can the target audience of developers expect? What can you use this API for....financial management of online payments.
+
+# # How to Connect to the Stripe API?
+......to connect to the Stripe API , you need to use the https://stripe.com/docs/api [https://api.stripe.com base URL]
+you need to also register for account on stripe.com to be able to gain full access. 
+
+# # How to Authenticate to the Stripe API? 
+.....go there.....do that.....obtain the API key
+Stripe API supports the following types of authentication
+....bearer token
+...explain and give example of what it will look like:  
+"Authorization: Bearer sk_test_51Nlw8nHQ7qoEwu9uO7aU68HgnoyAnrV5n2slXzPa67K6vsQiKnuI6WUvnNFdjt3MuorHcBXYBXYlX7CN8sdVhLpE00y5zpno1S"
+
+# # Requests and Responses of Stripe API
+# #  What are the requests that you can use?
+....
+# #  What responses can I expect?
+
+Why did I connect to this API in the first place?
+......To use its functionality
+.....What can you do with this particular Stripe API?
+.....As a developer using Stripe API you can for example:
+........Goal was to describe one function that Stripe API can achieve:
+.....check the balance on a credit card
