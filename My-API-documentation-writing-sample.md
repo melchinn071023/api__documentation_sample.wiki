@@ -13,7 +13,8 @@ This is the technical writing portfolio of Mel Chinn.
 <img width="113" alt="image" src="https://github.com/melchinn071023/api__documentation_sample/assets/143894822/5eae37d7-9e83-4210-a3a0-fd0a27746448">
 
 
-### What can you use this API for....financial management of online payments.
+### What can you use this API for?
+> financial management of online payments.
 
 ## How to Connect to the Stripe API?
 ### How to connect to the Stripe API
