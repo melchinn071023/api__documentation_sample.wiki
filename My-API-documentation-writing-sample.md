@@ -14,14 +14,13 @@ This is the technical writing portfolio of Mel Chinn.
 
 
 ### What can you use this API for?
-> financial management of online payments.
+> Financial management of online payments.
 
-## How to Connect to the Stripe API?
-### How to connect to the Stripe API
-......you need to use the https://stripe.com/docs/api [https://api.stripe.com base URL]
-.......you need to also register for account on stripe.com to be able to gain full access. 
+### How to Connect to the Stripe API?
+<img width="347" alt="image" src="https://github.com/melchinn071023/api__documentation_sample/assets/143894822/f5ee2164-80db-48ec-a0d4-37e6752374f5">
+> you need to also register for account on stripe.com to be able to gain full access. 
 
-# # How to Authenticate to the Stripe API? 
+How to Authenticate to the Stripe API? 
 .....go there.....do that.....obtain the API key
 Stripe API supports the following types of authentication
 ....bearer token
