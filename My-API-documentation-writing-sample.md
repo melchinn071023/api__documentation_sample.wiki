@@ -19,7 +19,7 @@ Stripe API supports the following types of authentication
 ....
 # #  What responses can I expect?
 
-Why did I connect to this API in the first place?
+# # Why did I connect to this API in the first place?
 ......To use its functionality
 .....What can you do with this particular Stripe API?
 .....As a developer using Stripe API you can for example:
